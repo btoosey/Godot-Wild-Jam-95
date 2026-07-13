@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://wafp720ax0hu"]
+
+[ext_resource type="Script" uid="uid://c5f124rdwmjk5" path="res://scenes/ui/number_counter/number_counter.gd" id="1_v8bnl"]
+
+[node name="NumberCounter" type="Label" unique_id=12049302]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "0"
+script = ExtResource("1_v8bnl")
